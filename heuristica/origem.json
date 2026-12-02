@@ -1,0 +1,15 @@
+{
+  "arquivo_fonte": "LinkShield_Extens-o-main (1).zip",
+  "arquivos_sha256": {
+    "LICENSE": "dbb151a999da098a37e736ebe248fb17bb3a4b6eb590eeca1fb19941fec8c4f5",
+    "package.json": "11f8805bf8770994a9805dcd937ec1eaf2b6f1073ff6c2a141ed2c39bf0fc5b9",
+    "README.md": "d744d6a006d632b1b89604457fb0abd07d5fe380e956bcaa54b2cde92d3a6ae0",
+    "src/lib/heuristica.js": "522351e2b179fc1b71344a7047c0618b6d33b972a7f1804b4ec3af694da27548",
+    "src/lib/dominio.js": "27a8d3b3157e1bfbd673e62d5131e0afdec51b81f97f576d1d94199ee8ad0239",
+    "src/lib/marcas.js": "1a2be43f97726027b055bc0b1606711cfdec8260b92b94ea98f614a4ce563a50",
+    "src/lib/similaridade.js": "41b08729c9f6fa36198514b5a37fc00071f66aa6b3f53a85f27563c4dfd1770b",
+    "tests/verificar.js": "79c58b25deae79d9dda23b52fe142b17a2869b04a9d9de477d96c24b143e5018",
+    "tests/falsos-positivos.js": "b2b179581be4ddfa8d8a66ee1451bff255aba1702e19efd2ed4f96c9f01e0608",
+    "tests/conjunto-inicial.txt": "1ca7684a921a7edb2c67166ee871f580887f1acc8b2f167371a3722737f64cfa"
+  }
+}

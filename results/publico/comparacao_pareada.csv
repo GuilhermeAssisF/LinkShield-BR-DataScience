@@ -1,0 +1,7 @@
+modelo,fraudes_recuperadas,fraudes_perdidas_vs_heuristica,fp_evitados,novos_fp
+logistic_regression,15522,6,833,518
+decision_tree,15537,6,831,415
+random_forest,15547,6,823,541
+xgboost,15550,6,817,569
+lightgbm,15546,6,821,507
+hibrido_exploratorio,15521,6,521,62

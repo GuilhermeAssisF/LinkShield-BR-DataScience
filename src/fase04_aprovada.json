@@ -1,0 +1,93 @@
+{
+  "fase": "avaliacao_heuristica_local",
+  "execucao_utc": "2026-12-01T14:37:05.807857+00:00",
+  "sha256_dataset": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+  "sha256_particao": "8a9d3b444933ea0a0a16ec8e42f2b0bae5ceb6198f34324f4fe64c35d7a5b941",
+  "sha256_motor": {
+    "LICENSE": "dbb151a999da098a37e736ebe248fb17bb3a4b6eb590eeca1fb19941fec8c4f5",
+    "package.json": "11f8805bf8770994a9805dcd937ec1eaf2b6f1073ff6c2a141ed2c39bf0fc5b9",
+    "README.md": "d744d6a006d632b1b89604457fb0abd07d5fe380e956bcaa54b2cde92d3a6ae0",
+    "src/lib/heuristica.js": "522351e2b179fc1b71344a7047c0618b6d33b972a7f1804b4ec3af694da27548",
+    "src/lib/dominio.js": "27a8d3b3157e1bfbd673e62d5131e0afdec51b81f97f576d1d94199ee8ad0239",
+    "src/lib/marcas.js": "1a2be43f97726027b055bc0b1606711cfdec8260b92b94ea98f614a4ce563a50",
+    "src/lib/similaridade.js": "41b08729c9f6fa36198514b5a37fc00071f66aa6b3f53a85f27563c4dfd1770b",
+    "tests/verificar.js": "79c58b25deae79d9dda23b52fe142b17a2869b04a9d9de477d96c24b143e5018",
+    "tests/falsos-positivos.js": "b2b179581be4ddfa8d8a66ee1451bff255aba1702e19efd2ed4f96c9f01e0608",
+    "tests/conjunto-inicial.txt": "1ca7684a921a7edb2c67166ee871f580887f1acc8b2f167371a3722737f64cfa"
+  },
+  "sha256_adapter": "60c12329f4c42d04e3b84665ff1e13248d72a8e8e085370ee363d0209f7388eb",
+  "sha256_predicoes": "113277ee727434237d3ee47fd9b694367b96e2f044d3d239eb59d36e4121b7c9",
+  "python": "3.13.18",
+  "sklearn": "1.8.0",
+  "sistema": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "total_teste": 47074,
+  "validas": 47074,
+  "cobertura": 1.0,
+  "status": {
+    "ok": 47074
+  },
+  "falhas_phishing": 0,
+  "falhas_legitimas": 0,
+  "google_safe_browsing": false,
+  "contexto_formulario": false,
+  "limiares": {
+    "atencao": 25,
+    "alto": 50
+  },
+  "metricas_validas": {
+    "n": 47074,
+    "vn": 26123,
+    "fp": 847,
+    "fn": 15654,
+    "vp": 4450,
+    "acuracia": 0.649466796957981,
+    "precisao": 0.8400981687747782,
+    "recall": 0.22134898527656188,
+    "f1": 0.35037990630290144,
+    "especificidade": 0.9685947348906192,
+    "fpr": 0.03140526510938079,
+    "fnr": 0.7786510147234381,
+    "roc_auc": 0.9094610288273319,
+    "pr_auc_trapezoidal": 0.8615899618014204,
+    "average_precision": 0.8498684986490669
+  },
+  "limites_cobertura": {
+    "recall_min": 0.22134898527656188,
+    "recall_max": 0.22134898527656188,
+    "fpr_min": 0.03140526510938079,
+    "fpr_max": 0.03140526510938079
+  },
+  "tempos": {
+    "tempo_lote_s": 45.004334886999914,
+    "tempo_lote_ms_por_url": 0.9560337954497157,
+    "node": "v22.23.4",
+    "tempo_ponta_a_ponta_s": 45.85819772600007,
+    "motor_media_ms": 0.9149425084972662,
+    "motor_mediana_ms": 0.6906834999990679,
+    "motor_p95_ms": 1.3178895999991704,
+    "motor_max_ms": 19.360081000000037
+  },
+  "fatores": {
+    "credenciais_em_http": 9304,
+    "digitos_no_rotulo": 6652,
+    "hospedagem_gratuita": 6371,
+    "hifens_no_dominio": 899,
+    "tld_abusado": 3266,
+    "gov_falso": 743,
+    "subdominios_excessivos": 1440,
+    "marca_fora_do_oficial": 554,
+    "url_muito_longa": 1022,
+    "arroba_na_url": 355,
+    "typosquatting": 183,
+    "punycode": 49,
+    "extensao_perigosa": 70,
+    "url_codificada": 74,
+    "sufixo_trocado": 10,
+    "ip_como_host": 94,
+    "encurtador": 78,
+    "termos_sensiveis": 130,
+    "homoglifo": 3,
+    "redirecionamento_na_query": 31,
+    "porta_incomum": 4
+  }
+}

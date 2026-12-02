@@ -1,0 +1,2 @@
+nodejs
+libgomp1

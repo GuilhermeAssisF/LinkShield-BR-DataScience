@@ -1,0 +1,722 @@
+{
+  "fase": "06.1_diagnostico_externo_v1",
+  "execucao_utc": "2026-12-01T20:21:30.778791+00:00",
+  "fingerprint_v1": "c19c0d47eda2f988eb2e2d55829c2ba20fe2adb72f440c2d83365eee37b47447",
+  "versoes": {
+    "python": "3.13.17",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0",
+    "xgboost": "3.1.3",
+    "lightgbm": "4.6.0",
+    "joblib": "1.5.3",
+    "idna": "3.17"
+  },
+  "diferencas_versoes": {
+    "python": {
+      "v1": "3.13.18",
+      "atual": "3.13.17"
+    }
+  },
+  "sha256_uci": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+  "sha256_diagnostico": "e0b09a862784b07420f9967045cc0218a410a9199c523be3c4968adbc59a4f2e",
+  "sha256_reserva": "58f6492778f3c65c01fe42246223de7c0d78b59e5355a9356a3054bd62a8fda4",
+  "teste_reservado_avaliado": false,
+  "modelos_retreinados": false,
+  "cotas": {
+    "simples": 1000,
+    "caminho": 2000,
+    "parametros": 2000,
+    "phishing": 5000
+  },
+  "coleta_elegivel": {
+    "n": 5998,
+    "grupos": 3088,
+    "legitimas": 998,
+    "phishing": 5000,
+    "segmentos_por_classe": [
+      {
+        "classe": 0,
+        "segmento": "caminho",
+        "n": 987
+      },
+      {
+        "classe": 0,
+        "segmento": "simples",
+        "n": 11
+      },
+      {
+        "classe": 1,
+        "segmento": "caminho",
+        "n": 2421
+      },
+      {
+        "classe": 1,
+        "segmento": "parametros",
+        "n": 664
+      },
+      {
+        "classe": 1,
+        "segmento": "simples",
+        "n": 1915
+      }
+    ],
+    "legitimas_por_tipo_fonte": {
+      "Sitemap_institucional_proxy": 998
+    }
+  },
+  "filtros": {
+    "recebidas": 21209,
+    "dominio_original_ou_caso_motivador": 10739,
+    "invalidas": 2,
+    "grupos_mistos": 0,
+    "registros_grupos_mistos": 0,
+    "duplicadas": 0,
+    "cap_dominio": 3004,
+    "cap_cotas": 1466
+  },
+  "diagnostico": {
+    "n": 3598,
+    "grupos": 1857,
+    "legitimas": 598,
+    "phishing": 3000,
+    "segmentos_por_classe": [
+      {
+        "classe": 0,
+        "segmento": "caminho",
+        "n": 591
+      },
+      {
+        "classe": 0,
+        "segmento": "simples",
+        "n": 7
+      },
+      {
+        "classe": 1,
+        "segmento": "caminho",
+        "n": 1373
+      },
+      {
+        "classe": 1,
+        "segmento": "parametros",
+        "n": 418
+      },
+      {
+        "classe": 1,
+        "segmento": "simples",
+        "n": 1209
+      }
+    ],
+    "legitimas_por_tipo_fonte": {
+      "Sitemap_institucional_proxy": 598
+    }
+  },
+  "reserva_teste": {
+    "n": 2400,
+    "grupos": 1231,
+    "legitimas": 400,
+    "phishing": 2000,
+    "segmentos_por_classe": [
+      {
+        "classe": 0,
+        "segmento": "caminho",
+        "n": 396
+      },
+      {
+        "classe": 0,
+        "segmento": "simples",
+        "n": 4
+      },
+      {
+        "classe": 1,
+        "segmento": "caminho",
+        "n": 1048
+      },
+      {
+        "classe": 1,
+        "segmento": "parametros",
+        "n": 246
+      },
+      {
+        "classe": 1,
+        "segmento": "simples",
+        "n": 706
+      }
+    ],
+    "legitimas_por_tipo_fonte": {
+      "Sitemap_institucional_proxy": 400
+    }
+  },
+  "fontes": {
+    "phishtank": {
+      "linhas": 42188,
+      "elegiveis_verificacao": 19470,
+      "sha256": "8b8224220202b67e828033810d101910c6ca060ae1903bc9b05d55d90fccc062"
+    },
+    "commoncrawl": {},
+    "sitemaps": {
+      "n_hosts": 65,
+      "status": {
+        "robots_http_525": 1,
+        "xml_http_403": 13,
+        "hosts_sem_candidatos": 47,
+        "xml_ok": 59,
+        "urls_rejeitadas": 10075,
+        "xml_http_302": 4,
+        "xml_http_301": 10,
+        "hosts_com_candidatos": 18,
+        "robots_http_404": 15,
+        "xml_http_404": 48,
+        "robots_falha": 28,
+        "robots_http_301": 15,
+        "xml_falha": 13,
+        "robots_http_302": 7,
+        "robots_http_403": 8,
+        "robots_http_429": 2,
+        "xml_http_307": 4,
+        "robots_http_308": 1
+      },
+      "rotulo": "proxy institucional; URL anunciada no sitemap, sem verificação do conteúdo",
+      "coleta_utc_fim": "2026-12-01T19:41:42.443388+00:00",
+      "limite_xml_por_host": 6,
+      "registry_sha256": "4a04b5d591fcd512e32fc19cf8e5f19c1395d2c128f6c76940574f636499a7a7"
+    },
+    "revisao_manual": null
+  },
+  "metricas": [
+    {
+      "n": 3598,
+      "vn": 312,
+      "fp": 286,
+      "fn": 2535,
+      "vp": 465,
+      "acuracia": 0.21595330739299612,
+      "precisao": 0.6191744340878829,
+      "recall": 0.155,
+      "f1": 0.24793388429752067,
+      "especificidade": 0.5217391304347826,
+      "fpr": 0.4782608695652174,
+      "fnr": 0.845,
+      "roc_auc": 0.39114743589743595,
+      "pr_auc_trapezoidal": 0.7706621652150599,
+      "average_precision": 0.7828807286088648,
+      "modelo": "heuristica",
+      "limiar": 25.0,
+      "total": 3598,
+      "cobertura": 1.0,
+      "abstencoes_legitimas": 0,
+      "abstencoes_phishing": 0,
+      "recall_conservador": 0.155,
+      "fpr_max_com_abstencoes": 0.4782608695652174
+    },
+    {
+      "n": 3598,
+      "vn": 3,
+      "fp": 595,
+      "fn": 71,
+      "vp": 2929,
+      "acuracia": 0.8148971650917176,
+      "precisao": 0.8311577752553916,
+      "recall": 0.9763333333333334,
+      "f1": 0.8979153893316983,
+      "especificidade": 0.005016722408026756,
+      "fpr": 0.9949832775919732,
+      "fnr": 0.023666666666666666,
+      "roc_auc": 0.25039910813823857,
+      "pr_auc_trapezoidal": 0.8022727972385086,
+      "average_precision": 0.7456446598668947,
+      "modelo": "logistic_regression",
+      "limiar": 0.057565438762372544,
+      "total": 3598,
+      "cobertura": 1.0,
+      "abstencoes_legitimas": 0,
+      "abstencoes_phishing": 0,
+      "recall_conservador": 0.9763333333333334,
+      "fpr_max_com_abstencoes": 0.9949832775919732
+    },
+    {
+      "n": 3598,
+      "vn": 3,
+      "fp": 595,
+      "fn": 58,
+      "vp": 2942,
+      "acuracia": 0.8185102834908282,
+      "precisao": 0.8317783432287249,
+      "recall": 0.9806666666666667,
+      "f1": 0.9001070827596757,
+      "especificidade": 0.005016722408026756,
+      "fpr": 0.9949832775919732,
+      "fnr": 0.019333333333333334,
+      "roc_auc": 0.4744183389074694,
+      "pr_auc_trapezoidal": 0.9084968534033869,
+      "average_precision": 0.8265774885598393,
+      "modelo": "decision_tree",
+      "limiar": 0.06593406593406594,
+      "total": 3598,
+      "cobertura": 1.0,
+      "abstencoes_legitimas": 0,
+      "abstencoes_phishing": 0,
+      "recall_conservador": 0.9806666666666667,
+      "fpr_max_com_abstencoes": 0.9949832775919732
+    },
+    {
+      "n": 3598,
+      "vn": 3,
+      "fp": 595,
+      "fn": 51,
+      "vp": 2949,
+      "acuracia": 0.820455808782657,
+      "precisao": 0.8321106094808126,
+      "recall": 0.983,
+      "f1": 0.9012836185819071,
+      "especificidade": 0.005016722408026756,
+      "fpr": 0.9949832775919732,
+      "fnr": 0.017,
+      "roc_auc": 0.46167084726867336,
+      "pr_auc_trapezoidal": 0.9043874609190552,
+      "average_precision": 0.8228434517581329,
+      "modelo": "random_forest",
+      "limiar": 0.050548614662733186,
+      "total": 3598,
+      "cobertura": 1.0,
+      "abstencoes_legitimas": 0,
+      "abstencoes_phishing": 0,
+      "recall_conservador": 0.983,
+      "fpr_max_com_abstencoes": 0.9949832775919732
+    },
+    {
+      "n": 3598,
+      "vn": 3,
+      "fp": 595,
+      "fn": 51,
+      "vp": 2949,
+      "acuracia": 0.820455808782657,
+      "precisao": 0.8321106094808126,
+      "recall": 0.983,
+      "f1": 0.9012836185819071,
+      "especificidade": 0.005016722408026756,
+      "fpr": 0.9949832775919732,
+      "fnr": 0.017,
+      "roc_auc": 0.596843088071349,
+      "pr_auc_trapezoidal": 0.8997717702845704,
+      "average_precision": 0.8995590277769352,
+      "modelo": "xgboost",
+      "limiar": 0.04147704690694809,
+      "total": 3598,
+      "cobertura": 1.0,
+      "abstencoes_legitimas": 0,
+      "abstencoes_phishing": 0,
+      "recall_conservador": 0.983,
+      "fpr_max_com_abstencoes": 0.9949832775919732
+    },
+    {
+      "n": 3598,
+      "vn": 3,
+      "fp": 595,
+      "fn": 50,
+      "vp": 2950,
+      "acuracia": 0.820733740967204,
+      "precisao": 0.8321579689703809,
+      "recall": 0.9833333333333333,
+      "f1": 0.9014514896867838,
+      "especificidade": 0.005016722408026756,
+      "fpr": 0.9949832775919732,
+      "fnr": 0.016666666666666666,
+      "roc_auc": 0.39583500557413603,
+      "pr_auc_trapezoidal": 0.8450456806603189,
+      "average_precision": 0.8366525698783883,
+      "modelo": "lightgbm",
+      "limiar": 0.06657335126909297,
+      "total": 3598,
+      "cobertura": 1.0,
+      "abstencoes_legitimas": 0,
+      "abstencoes_phishing": 0,
+      "recall_conservador": 0.9833333333333333,
+      "fpr_max_com_abstencoes": 0.9949832775919732
+    },
+    {
+      "n": 3598,
+      "vn": 2,
+      "fp": 596,
+      "fn": 53,
+      "vp": 2947,
+      "acuracia": 0.8196220122290161,
+      "precisao": 0.8317809765735252,
+      "recall": 0.9823333333333333,
+      "f1": 0.9008100259819655,
+      "especificidade": 0.0033444816053511705,
+      "fpr": 0.9966555183946488,
+      "fnr": 0.017666666666666667,
+      "roc_auc": 0.37711622073578593,
+      "pr_auc_trapezoidal": 0.7711271717548505,
+      "average_precision": 0.7713647146683659,
+      "modelo": "hibrido_exploratorio",
+      "limiar": 0.19803121081655697,
+      "total": 3598,
+      "cobertura": 1.0,
+      "abstencoes_legitimas": 0,
+      "abstencoes_phishing": 0,
+      "recall_conservador": 0.9823333333333333,
+      "fpr_max_com_abstencoes": 0.9966555183946488
+    }
+  ],
+  "segmentos": [
+    {
+      "modelo": "heuristica",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "validas": 591,
+      "abstencoes": 0,
+      "erros": 280,
+      "taxa_erro_validas": 0.4737732657
+    },
+    {
+      "modelo": "heuristica",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "validas": 7,
+      "abstencoes": 0,
+      "erros": 6,
+      "taxa_erro_validas": 0.8571428571
+    },
+    {
+      "modelo": "heuristica",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "validas": 1373,
+      "abstencoes": 0,
+      "erros": 1262,
+      "taxa_erro_validas": 0.9191551347
+    },
+    {
+      "modelo": "heuristica",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "validas": 418,
+      "abstencoes": 0,
+      "erros": 370,
+      "taxa_erro_validas": 0.8851674641
+    },
+    {
+      "modelo": "heuristica",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "validas": 1209,
+      "abstencoes": 0,
+      "erros": 903,
+      "taxa_erro_validas": 0.746898263
+    },
+    {
+      "modelo": "logistic_regression",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "validas": 591,
+      "abstencoes": 0,
+      "erros": 591,
+      "taxa_erro_validas": 1.0
+    },
+    {
+      "modelo": "logistic_regression",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "validas": 7,
+      "abstencoes": 0,
+      "erros": 4,
+      "taxa_erro_validas": 0.5714285714
+    },
+    {
+      "modelo": "logistic_regression",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "validas": 1373,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "logistic_regression",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "validas": 418,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "logistic_regression",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "validas": 1209,
+      "abstencoes": 0,
+      "erros": 71,
+      "taxa_erro_validas": 0.05872622
+    },
+    {
+      "modelo": "decision_tree",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "validas": 591,
+      "abstencoes": 0,
+      "erros": 591,
+      "taxa_erro_validas": 1.0
+    },
+    {
+      "modelo": "decision_tree",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "validas": 7,
+      "abstencoes": 0,
+      "erros": 4,
+      "taxa_erro_validas": 0.5714285714
+    },
+    {
+      "modelo": "decision_tree",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "validas": 1373,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "decision_tree",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "validas": 418,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "decision_tree",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "validas": 1209,
+      "abstencoes": 0,
+      "erros": 58,
+      "taxa_erro_validas": 0.0479735318
+    },
+    {
+      "modelo": "random_forest",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "validas": 591,
+      "abstencoes": 0,
+      "erros": 591,
+      "taxa_erro_validas": 1.0
+    },
+    {
+      "modelo": "random_forest",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "validas": 7,
+      "abstencoes": 0,
+      "erros": 4,
+      "taxa_erro_validas": 0.5714285714
+    },
+    {
+      "modelo": "random_forest",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "validas": 1373,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "random_forest",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "validas": 418,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "random_forest",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "validas": 1209,
+      "abstencoes": 0,
+      "erros": 51,
+      "taxa_erro_validas": 0.0421836228
+    },
+    {
+      "modelo": "xgboost",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "validas": 591,
+      "abstencoes": 0,
+      "erros": 591,
+      "taxa_erro_validas": 1.0
+    },
+    {
+      "modelo": "xgboost",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "validas": 7,
+      "abstencoes": 0,
+      "erros": 4,
+      "taxa_erro_validas": 0.5714285714
+    },
+    {
+      "modelo": "xgboost",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "validas": 1373,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "xgboost",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "validas": 418,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "xgboost",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "validas": 1209,
+      "abstencoes": 0,
+      "erros": 51,
+      "taxa_erro_validas": 0.0421836228
+    },
+    {
+      "modelo": "lightgbm",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "validas": 591,
+      "abstencoes": 0,
+      "erros": 591,
+      "taxa_erro_validas": 1.0
+    },
+    {
+      "modelo": "lightgbm",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "validas": 7,
+      "abstencoes": 0,
+      "erros": 4,
+      "taxa_erro_validas": 0.5714285714
+    },
+    {
+      "modelo": "lightgbm",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "validas": 1373,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "lightgbm",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "validas": 418,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "lightgbm",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "validas": 1209,
+      "abstencoes": 0,
+      "erros": 50,
+      "taxa_erro_validas": 0.041356493
+    },
+    {
+      "modelo": "hibrido_exploratorio",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "validas": 591,
+      "abstencoes": 0,
+      "erros": 591,
+      "taxa_erro_validas": 1.0
+    },
+    {
+      "modelo": "hibrido_exploratorio",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "validas": 7,
+      "abstencoes": 0,
+      "erros": 5,
+      "taxa_erro_validas": 0.7142857143
+    },
+    {
+      "modelo": "hibrido_exploratorio",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "validas": 1373,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "hibrido_exploratorio",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "validas": 418,
+      "abstencoes": 0,
+      "erros": 0,
+      "taxa_erro_validas": 0.0
+    },
+    {
+      "modelo": "hibrido_exploratorio",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "validas": 1209,
+      "abstencoes": 0,
+      "erros": 53,
+      "taxa_erro_validas": 0.0438378825
+    }
+  ],
+  "limitacoes": [
+    "Rótulos legítimos institucionais são proxies; status 200 ou publicação em sitemap não garantem legitimidade de uma página. Sitemaps não confirmam disponibilidade ou data de criação das URLs.",
+    "Amostragem intencional, teto por domínio, exclusão de grupos mistos e de domínios UCI; não representa prevalência real.",
+    "PhishTank restringe fraudes verificadas e online no snapshot.",
+    "Avaliação diagnóstica: reserva externa não utilizada; não ajustar V1 com ela.",
+    "Escores não calibrados."
+  ]
+}

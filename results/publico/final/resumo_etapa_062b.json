@@ -1,0 +1,235 @@
+{
+  "fase": "06.2b_auditoria_descritiva",
+  "execucao_utc": "2026-12-02T12:55:59.919526+00:00",
+  "sha256_particao_uci": "8a9d3b444933ea0a0a16ec8e42f2b0bae5ceb6198f34324f4fe64c35d7a5b941",
+  "sha256_diagnostico": "e0b09a862784b07420f9967045cc0218a410a9199c523be3c4968adbc59a4f2e",
+  "sha256_reserva": "58f6492778f3c65c01fe42246223de7c0d78b59e5355a9356a3054bd62a8fda4",
+  "sha256_ampliacao": "8a87ac420831bbd4e7495d0cca88ae18c633e2851b606bc67b35e5a7108a4c2b",
+  "n_uci_dev": 188296,
+  "n_externo_dev": 4526,
+  "atributos": 43,
+  "candidato_dominio": [
+    "DomainLength",
+    "IsDomainIP",
+    "IsHTTPS",
+    "DomainLength_log1p",
+    "qtd_rotulos_host",
+    "qtd_pontos_host",
+    "qtd_hifens_host",
+    "qtd_digitos_host",
+    "proporcao_digitos_host",
+    "porta_incomum",
+    "tem_punycode",
+    "entropia_host",
+    "tem_userinfo",
+    "qtd_subdominios_aprox"
+  ],
+  "mudancas_maiores": [
+    {
+      "atributo": "comprimento_caminho",
+      "auc_uci": 0.653388322246456,
+      "auc_externo": 0.3153003796661299,
+      "delta_abs": 0.33808794258032615,
+      "inversao_direcao": true
+    },
+    {
+      "atributo": "IsHTTPS",
+      "auc_uci": 0.10838825854100882,
+      "auc_externo": 0.395153078970225,
+      "delta_abs": 0.2867648204292162,
+      "inversao_direcao": false
+    },
+    {
+      "atributo": "qtd_barras_caminho",
+      "auc_uci": 0.653388322246462,
+      "auc_externo": 0.368426378561927,
+      "delta_abs": 0.28496194368453504,
+      "inversao_direcao": true
+    },
+    {
+      "atributo": "DomainLength_log1p",
+      "auc_uci": 0.477734672551527,
+      "auc_externo": 0.6721505077085086,
+      "delta_abs": 0.19441583515698158,
+      "inversao_direcao": true
+    },
+    {
+      "atributo": "DomainLength",
+      "auc_uci": 0.477734672551527,
+      "auc_externo": 0.6721505077085086,
+      "delta_abs": 0.19441583515698158,
+      "inversao_direcao": true
+    },
+    {
+      "atributo": "profundidade_caminho",
+      "auc_uci": 0.5974411474058547,
+      "auc_externo": 0.4067689712673306,
+      "delta_abs": 0.19067217613852416,
+      "inversao_direcao": true
+    },
+    {
+      "atributo": "razao_dominio_url",
+      "auc_uci": 0.4759730205760829,
+      "auc_externo": 0.6556138575028706,
+      "delta_abs": 0.17964083692678773,
+      "inversao_direcao": true
+    },
+    {
+      "atributo": "entropia_host",
+      "auc_uci": 0.5234384369336162,
+      "auc_externo": 0.6577005607088251,
+      "delta_abs": 0.13426212377520885,
+      "inversao_direcao": false
+    },
+    {
+      "atributo": "proporcao_digitos_url",
+      "auc_uci": 0.5978193937621323,
+      "auc_externo": 0.7285487983405234,
+      "delta_abs": 0.1307294045783911,
+      "inversao_direcao": false
+    },
+    {
+      "atributo": "qtd_digitos_url",
+      "auc_uci": 0.5983286908174074,
+      "auc_externo": 0.7244195734398978,
+      "delta_abs": 0.12609088262249046,
+      "inversao_direcao": false
+    }
+  ],
+  "segmentos": [
+    {
+      "base": "uci_dev",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 107880,
+      "grupos": 105691
+    },
+    {
+      "base": "uci_dev",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 17916,
+      "grupos": 6192
+    },
+    {
+      "base": "uci_dev",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 5062,
+      "grupos": 1689
+    },
+    {
+      "base": "uci_dev",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 57438,
+      "grupos": 28194
+    },
+    {
+      "base": "externo_diag",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 591,
+      "grupos": 14
+    },
+    {
+      "base": "externo_diag",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 7,
+      "grupos": 7
+    },
+    {
+      "base": "externo_diag",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "grupos": 810
+    },
+    {
+      "base": "externo_diag",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "grupos": 244
+    },
+    {
+      "base": "externo_diag",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "grupos": 855
+    },
+    {
+      "base": "externo_ampliado",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 1462,
+      "grupos": 46
+    },
+    {
+      "base": "externo_ampliado",
+      "classe": 0,
+      "segmento": "parametros",
+      "n": 6,
+      "grupos": 1
+    },
+    {
+      "base": "externo_ampliado",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 58,
+      "grupos": 50
+    },
+    {
+      "base": "externo_ampliado",
+      "classe": 1,
+      "segmento": "caminho",
+      "n": 1373,
+      "grupos": 810
+    },
+    {
+      "base": "externo_ampliado",
+      "classe": 1,
+      "segmento": "parametros",
+      "n": 418,
+      "grupos": 244
+    },
+    {
+      "base": "externo_ampliado",
+      "classe": 1,
+      "segmento": "simples",
+      "n": 1209,
+      "grupos": 855
+    },
+    {
+      "base": "ampliacao",
+      "classe": 0,
+      "segmento": "caminho",
+      "n": 871,
+      "grupos": 32
+    },
+    {
+      "base": "ampliacao",
+      "classe": 0,
+      "segmento": "parametros",
+      "n": 6,
+      "grupos": 1
+    },
+    {
+      "base": "ampliacao",
+      "classe": 0,
+      "segmento": "simples",
+      "n": 51,
+      "grupos": 43
+    }
+  ],
+  "modelos_retreinados": false,
+  "reserva_classificada": false,
+  "limitacoes": [
+    "AUC univariada descreve associação, não contribuição causal ou desempenho multivariado.",
+    "Amostra externa institucional e com poucos parâmetros legítimos; não representa a internet.",
+    "Conjunto de atributos de domínio é hipótese de ablação, não seleção final.",
+    "Nenhum rótulo ou atributo do teste externo foi lido nesta auditoria."
+  ]
+}

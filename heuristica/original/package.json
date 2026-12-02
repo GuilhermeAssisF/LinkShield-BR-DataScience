@@ -1,0 +1,8 @@
+{
+  "name": "linkshield-br",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Extensão de navegador para análise de URLs suspeitas (TCC IFSULDEMINAS). O package.json existe apenas para rodar os testes locais em Node; a extensão em si não tem build nem dependências.",
+  "scripts": { "test": "node tests/verificar.js" }
+}

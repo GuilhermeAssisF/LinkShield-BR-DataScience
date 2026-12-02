@@ -1,0 +1,276 @@
+{
+  "version": "1.0.0",
+  "source": "URL HTTP(S) textual; hostname lexical sem porta, colchetes ou credenciais",
+  "target": {
+    "name": "target_phishing",
+    "0": "legítima",
+    "1": "phishing"
+  },
+  "features": [
+    {
+      "name": "URLLength",
+      "dtype": "int64"
+    },
+    {
+      "name": "DomainLength",
+      "dtype": "int64"
+    },
+    {
+      "name": "IsDomainIP",
+      "dtype": "int64"
+    },
+    {
+      "name": "IsHTTPS",
+      "dtype": "int64"
+    },
+    {
+      "name": "URLLength_log1p",
+      "dtype": "float64"
+    },
+    {
+      "name": "DomainLength_log1p",
+      "dtype": "float64"
+    },
+    {
+      "name": "razao_dominio_url",
+      "dtype": "float64"
+    },
+    {
+      "name": "profundidade_caminho",
+      "dtype": "int64"
+    },
+    {
+      "name": "tem_query",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_digitos_url",
+      "dtype": "int64"
+    },
+    {
+      "name": "proporcao_digitos_url",
+      "dtype": "float64"
+    },
+    {
+      "name": "faixa_url_curta",
+      "dtype": "int64"
+    },
+    {
+      "name": "faixa_url_media",
+      "dtype": "int64"
+    },
+    {
+      "name": "faixa_url_longa",
+      "dtype": "int64"
+    },
+    {
+      "name": "faixa_url_muito_longa",
+      "dtype": "int64"
+    },
+    {
+      "name": "comprimento_caminho",
+      "dtype": "int64"
+    },
+    {
+      "name": "comprimento_query",
+      "dtype": "int64"
+    },
+    {
+      "name": "comprimento_fragmento",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_rotulos_host",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_pontos_host",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_hifens_host",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_barras_caminho",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_arrobas",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_percentuais",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_iguais",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_e_comercial",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_underscores",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_interrogacoes",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_letras_ascii",
+      "dtype": "int64"
+    },
+    {
+      "name": "proporcao_simbolos",
+      "dtype": "float64"
+    },
+    {
+      "name": "qtd_digitos_host",
+      "dtype": "int64"
+    },
+    {
+      "name": "proporcao_digitos_host",
+      "dtype": "float64"
+    },
+    {
+      "name": "porta_incomum",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_parametros",
+      "dtype": "int64"
+    },
+    {
+      "name": "tem_fragmento",
+      "dtype": "int64"
+    },
+    {
+      "name": "tem_punycode",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_escapes_percentuais",
+      "dtype": "int64"
+    },
+    {
+      "name": "entropia_url",
+      "dtype": "float64"
+    },
+    {
+      "name": "entropia_host",
+      "dtype": "float64"
+    },
+    {
+      "name": "qtd_termos_sensiveis",
+      "dtype": "int64"
+    },
+    {
+      "name": "tem_url_em_query",
+      "dtype": "int64"
+    },
+    {
+      "name": "tem_userinfo",
+      "dtype": "int64"
+    },
+    {
+      "name": "qtd_subdominios_aprox",
+      "dtype": "int64"
+    }
+  ],
+  "sets": {
+    "A_basico": [
+      "URLLength",
+      "DomainLength",
+      "IsDomainIP",
+      "IsHTTPS"
+    ],
+    "B_transformado": [
+      "URLLength",
+      "DomainLength",
+      "IsDomainIP",
+      "IsHTTPS",
+      "URLLength_log1p",
+      "DomainLength_log1p",
+      "razao_dominio_url",
+      "profundidade_caminho",
+      "tem_query",
+      "qtd_digitos_url",
+      "proporcao_digitos_url",
+      "faixa_url_curta",
+      "faixa_url_media",
+      "faixa_url_longa",
+      "faixa_url_muito_longa"
+    ],
+    "C_expandido": [
+      "URLLength",
+      "DomainLength",
+      "IsDomainIP",
+      "IsHTTPS",
+      "URLLength_log1p",
+      "DomainLength_log1p",
+      "razao_dominio_url",
+      "profundidade_caminho",
+      "tem_query",
+      "qtd_digitos_url",
+      "proporcao_digitos_url",
+      "faixa_url_curta",
+      "faixa_url_media",
+      "faixa_url_longa",
+      "faixa_url_muito_longa",
+      "comprimento_caminho",
+      "comprimento_query",
+      "comprimento_fragmento",
+      "qtd_rotulos_host",
+      "qtd_pontos_host",
+      "qtd_hifens_host",
+      "qtd_barras_caminho",
+      "qtd_arrobas",
+      "qtd_percentuais",
+      "qtd_iguais",
+      "qtd_e_comercial",
+      "qtd_underscores",
+      "qtd_interrogacoes",
+      "qtd_letras_ascii",
+      "proporcao_simbolos",
+      "qtd_digitos_host",
+      "proporcao_digitos_host",
+      "porta_incomum",
+      "qtd_parametros",
+      "tem_fragmento",
+      "tem_punycode",
+      "qtd_escapes_percentuais",
+      "entropia_url",
+      "entropia_host",
+      "qtd_termos_sensiveis",
+      "tem_url_em_query",
+      "tem_userinfo",
+      "qtd_subdominios_aprox"
+    ]
+  },
+  "sensitive_terms": [
+    "login",
+    "senha",
+    "password",
+    "verify",
+    "verificar",
+    "validacao",
+    "verification",
+    "account",
+    "conta",
+    "pagamento",
+    "payment",
+    "secure",
+    "seguranca",
+    "update",
+    "atualizar",
+    "confirm",
+    "confirmar",
+    "recuperar",
+    "access",
+    "acesso"
+  ],
+  "precision": "Float64; comparação Python/JS com tolerância 1e-10; normalização ajustável somente no treino"
+}

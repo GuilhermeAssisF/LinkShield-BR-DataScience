@@ -1,0 +1,128 @@
+# ══════════════════════════════════════════════════════════════════════════
+# Conjunto inicial de avaliação — LinkShield BR
+# Formato: url;rotulo   (rotulo = legitima | fraudulenta)
+# Linhas com # sao ignoradas.
+#
+# As URLs fraudulentas sao SINTETICAS: foram construidas reproduzindo os
+# padroes descritos na secao 2.3.2 do trabalho, nao coletadas de campanhas
+# ativas. Isso torna o experimento reproduzivel por terceiros e elimina o
+# risco de acesso acidental a pagina maliciosa. Nenhuma delas e aberta pela
+# bancada — apenas a string e analisada.
+# ══════════════════════════════════════════════════════════════════════════
+
+# ─── LEGITIMAS: bancos e pagamentos ───────────────────────────────────────
+https://www.itau.com.br/;legitima
+https://conta.itau.com.br/login;legitima
+https://www.bb.com.br/site/pra-voce/;legitima
+https://www.bradesco.com.br/html/classic/index.shtm;legitima
+https://www.santander.com.br/login;legitima
+https://www.nubank.com.br/contato/;legitima
+https://www.caixa.gov.br/beneficios-trabalhador/fgts/Paginas/default.aspx;legitima
+https://www.picpay.com/site/pagamentos;legitima
+https://www.mercadopago.com.br/costs-section;legitima
+https://www.sicredi.com.br/site/;legitima
+https://www.c6bank.com.br/conta-digital;legitima
+https://www.paypal.com/br/home;legitima
+
+# ─── LEGITIMAS: governo ───────────────────────────────────────────────────
+https://www.gov.br/pt-br;legitima
+https://www.gov.br/inss/pt-br;legitima
+https://www.gov.br/receitafederal/pt-br/assuntos/irpf;legitima
+https://sso.acesso.gov.br/login?client_id=meu.inss.gov.br;legitima
+https://www.detran.mg.gov.br/veiculos/ipva;legitima
+https://www2.camara.leg.br/atividade-legislativa;legitima
+https://www.tjmg.jus.br/portal-tjmg/;legitima
+https://www.ifsuldeminas.edu.br/machado;legitima
+
+# ─── LEGITIMAS: comercio e entrega ────────────────────────────────────────
+https://www.mercadolivre.com.br/ofertas;legitima
+https://produto.mercadolivre.com.br/MLB-123456-camera-seguranca-_JM;legitima
+https://shopee.com.br/Suporte-Camera-3D-i.123.456;legitima
+https://www.magazineluiza.com.br/busca/notebook/;legitima
+https://www.americanas.com.br/categoria/eletronicos;legitima
+https://www.amazon.com.br/gp/help/customer/display.html;legitima
+https://www.kabum.com.br/hardware;legitima
+https://www.correios.com.br/rastreamento;legitima
+https://www.jadlog.com.br/tracking;legitima
+
+# ─── LEGITIMAS: armadilhas de falso positivo ──────────────────────────────
+# Palavras portuguesas que contem nome de marca ou termo sensivel.
+# Se alguma destas for classificada como suspeita, ha regra mal calibrada.
+https://www.receitasnestle.com.br/receitas/bolo-de-cenoura;legitima
+https://www.tudogostoso.com.br/receita/1234-bolo-de-fuba.html;legitima
+https://amazonia.org.br/quem-somos;legitima
+https://www.clarodigital.com.br/planos;legitima
+https://www.contabilizei.com.br/contabilidade-online;legitima
+https://www.seguros.com.br/cotacao-auto;legitima
+https://blog.originalconteudo.com.br/marketing;legitima
+https://www.contadigital.com.br/sobre;legitima
+https://www.entregasrapidas.com.br/orcamento;legitima
+https://www.centraldoaluno.com.br/login;legitima
+
+# ─── LEGITIMAS: uso cotidiano e tecnico ───────────────────────────────────
+https://www.google.com/search?q=extensao+chrome+manifest+v3;legitima
+https://www.youtube.com/watch?v=abc123XYZ;legitima
+https://pt.wikipedia.org/wiki/Phishing;legitima
+https://stackoverflow.com/questions/1234/como-validar-url-javascript;legitima
+https://developer.chrome.com/docs/extensions/mv3/intro/;legitima
+https://github.com/pierre/linkshield;legitima
+https://console.firebase.google.com/project/teste/firestore;legitima
+https://www.whatsapp.com/download;legitima
+https://www.netflix.com/browse;legitima
+https://open.spotify.com/album/123abc;legitima
+
+# ─── FRAUDULENTAS: marca no subdominio (padrao dominante no Brasil) ───────
+https://bradesco.com.atendimento-cliente-seguro.top/login;fraudulenta
+https://itau.com.br.central-desbloqueio.xyz/acesso;fraudulenta
+https://nubank.com.br.seguranca-conta.click/verificar;fraudulenta
+https://www.caixa.gov.br.beneficio-social.online/consulta;fraudulenta
+https://santander.com.br.token-atualizacao.site/app;fraudulenta
+https://mercadopago.com.br.pagamento-pendente.cfd/pix;fraudulenta
+
+# ─── FRAUDULENTAS: typosquatting e homoglifos ─────────────────────────────
+https://www.1tau.com.br/login;fraudulenta
+https://www.bradseco.com.br/acesso;fraudulenta
+https://www.nubarnk.com.br/entrar;fraudulenta
+https://www.paypaI.com/signin;fraudulenta
+https://www.mercadoIivre.com.br/ofertas;fraudulenta
+https://www.g00gle.com/accounts;fraudulenta
+https://www.santamder.com.br/;fraudulenta
+https://www.corre1os.com.br/rastreio;fraudulenta
+
+# ─── FRAUDULENTAS: sufixo trocado ─────────────────────────────────────────
+https://itau.top/login;fraudulenta
+https://nubank.click/desbloqueio;fraudulenta
+https://correios.online/rastreamento;fraudulenta
+https://magazineluiza.shop/promocao;fraudulenta
+
+# ─── FRAUDULENTAS: falso governo ──────────────────────────────────────────
+https://gov-br-restituicao.xyz/imposto;fraudulenta
+https://meu-inss-beneficio.com/consulta-liberada;fraudulenta
+https://www.govbr-auxilio.site/cadastro;fraudulenta
+https://receita-federal-regularizacao.online/cpf;fraudulenta
+https://detran-ipva-desconto.top/pagamento;fraudulenta
+https://fgts-saque-liberado.cfd/consultar;fraudulenta
+
+# ─── FRAUDULENTAS: IP, porta e transporte ─────────────────────────────────
+http://192.168.10.4/pix/atualizar-cadastro;fraudulenta
+http://45.132.88.201:8080/banco/login;fraudulenta
+http://203.0.113.55/inss/beneficio/confirmar;fraudulenta
+
+# ─── FRAUDULENTAS: hospedagem gratuita ────────────────────────────────────
+https://nubank-seguranca.web.app/desbloqueio;fraudulenta
+https://itau-token-app.pages.dev/validar;fraudulenta
+https://caixa-fgts-saque.netlify.app/consulta;fraudulenta
+https://bb-recadastramento.firebaseapp.com/acesso;fraudulenta
+
+# ─── FRAUDULENTAS: truques de estrutura da URL ────────────────────────────
+https://www.bb.com.br@site-falso-cliente.top/login;fraudulenta
+https://redirecionar.top/go?url=https://banco-seguro-login.xyz/entrar;fraudulenta
+https://atualizacao-cadastral-urgente-cliente-banco-seguro-verificacao.top/conta/login/validar/senha;fraudulenta
+https://download-comprovante.top/nota-fiscal-eletronica.exe;fraudulenta
+https://boleto-segunda-via.xyz/%70%69%78/%61%74%75%61%6c%69%7a%61%72/%63%6f%6e%74%61;fraudulenta
+
+# ─── FRAUDULENTAS: iscas de urgencia e premio ─────────────────────────────
+https://premio-shopee-sorteio.click/ganhador;fraudulenta
+https://correios-taxa-alfandega-pagamento.online/pix;fraudulenta
+https://whatsapp-verificacao-conta.site/codigo;fraudulenta
+https://netflix-pagamento-recusado.cfd/atualizar-cartao;fraudulenta

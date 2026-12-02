@@ -1,0 +1,6 @@
+modelo,n_amostra,media_ms,mediana_ms,p95_ms,lote_s,lote_ms_por_url,meta_media_100ms_atendida,escopo_lote,escopo_individual
+logistic_regression,200,9.590978959997187,8.958034499983114,13.458782749984266,0.1566000970000232,0.003326679207206169,True,inferência com atributos pré-calculados,extração + dataframe + inferência Python aquecido
+decision_tree,200,8.790463674999955,8.526230999962081,10.237098650100048,0.07606542700000318,0.0016158692059311548,True,inferência com atributos pré-calculados,extração + dataframe + inferência Python aquecido
+random_forest,200,44.139156434998206,43.648628500022824,52.19252784992818,0.34903219900002114,0.007414543038620494,True,inferência com atributos pré-calculados,extração + dataframe + inferência Python aquecido
+xgboost,200,24.898714265002013,16.20180650002112,41.13484394999318,0.3066791370000601,0.006514830628373627,True,inferência com atributos pré-calculados,extração + dataframe + inferência Python aquecido
+lightgbm,200,10.090797075002342,9.637688499992692,11.67469939993566,0.2703422370000226,0.005742920444407158,True,inferência com atributos pré-calculados,extração + dataframe + inferência Python aquecido

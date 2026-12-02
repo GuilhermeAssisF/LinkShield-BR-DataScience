@@ -1,0 +1,11 @@
+base,modelo,fp_evitados,novos_fp,fraudes_recuperadas,fraudes_perdidas
+uci_teste,logistic_regression,231,96,7,3427
+uci_teste,decision_tree,376,44,2,809
+uci_teste,random_forest,560,0,0,1549
+uci_teste,xgboost,586,0,0,1570
+uci_teste,lightgbm,531,0,0,1675
+externo_reserva,logistic_regression,226,0,1,671
+externo_reserva,decision_tree,158,0,4,197
+externo_reserva,random_forest,256,0,0,435
+externo_reserva,xgboost,189,0,0,418
+externo_reserva,lightgbm,248,0,0,542

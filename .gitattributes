@@ -1,0 +1,5 @@
+# Os hashes científicos são calculados sobre bytes, inclusive finais de linha.
+# Não normalizar arquivos ao transportar entre Windows, Linux e GitHub.
+* -text
+*.joblib binary
+*.png binary

@@ -1,0 +1,48 @@
+{
+  "fase": "engenharia_atributos_e_particao",
+  "sha256_dataset": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+  "execucao_utc": "2026-12-01T13:24:01.886666+00:00",
+  "python": "3.13.18",
+  "sklearn": "1.8.0",
+  "idna": "3.17",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "contrato": "1.0.0",
+  "psl_sha256": "921f7ab81ce97fdcc05ca277c88d42f8bcb5187786a3f0ef7734bdfa61bee35a",
+  "dimensoes_atributos": [
+    235370,
+    43
+  ],
+  "registros_limpos": 235370,
+  "rejeitadas": 0,
+  "motivos_rejeicao": {},
+  "conjuntos": {
+    "A_basico": 4,
+    "B_transformado": 15,
+    "C_expandido": 43
+  },
+  "seed": 42,
+  "n_splits": 5,
+  "grupos_totais": 175506,
+  "grupos_intersecao": 0,
+  "grupos_especiais": 5,
+  "particoes": {
+    "desenvolvimento": {
+      "registros": 188296,
+      "grupos": 140405,
+      "legitimas": 107880,
+      "phishing": 80416
+    },
+    "teste": {
+      "registros": 47074,
+      "grupos": 35101,
+      "legitimas": 26970,
+      "phishing": 20104
+    }
+  },
+  "proporcao_teste": 0.2,
+  "paridade_node_reexecutada": true,
+  "sha256_particao": "8a9d3b444933ea0a0a16ec8e42f2b0bae5ceb6198f34324f4fe64c35d7a5b941",
+  "sha256_extrator_python": "6f07bedb88fd2598ab7d8af94c0d90008e75e9bd171d6a5fff62c7f92c774fcd",
+  "sha256_extrator_js": "6df9f5e384a30a8897818ed07aad2053899e7b3ea64ec28a596f8896eecfa5ed"
+}

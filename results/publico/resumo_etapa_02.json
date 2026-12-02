@@ -1,0 +1,99 @@
+{
+  "fase": "consolidacao_coleta_limpeza_transformacao",
+  "manifesto": {
+    "fonte": "https://archive.ics.uci.edu/static/public/967/phiusiil%2Bphishing%2Burl%2Bdataset.zip",
+    "sha256_zip": "0a639fd03aea6308c5b1c10c92aa23c2ce1505447a9137271865cd0badc9a59a",
+    "execucao_utc": "2026-12-01T17:37:35.120539+00:00",
+    "registros": 235795,
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "registros_limpos": 235370,
+    "quarentena": 0,
+    "duplicatas": 425
+  },
+  "dimensoes_bruto": [
+    235795,
+    56
+  ],
+  "dimensoes_limpo": [
+    235370,
+    23
+  ],
+  "dimensoes_transformado": [
+    235370,
+    38
+  ],
+  "classes_limpas": {
+    "1": 134850,
+    "0": 100520
+  },
+  "outliers_preservados": 21814,
+  "alteracoes_registradas": 187674,
+  "qualidade_antes_depois": {
+    "registros": {
+      "antes": 235795,
+      "depois": 235370
+    },
+    "células nulas (recorte)": {
+      "antes": 0,
+      "depois": 0
+    },
+    "URLs ausentes/vazias": {
+      "antes": 0,
+      "depois": 0
+    },
+    "linhas idênticas excedentes": {
+      "antes": 0,
+      "depois": 0
+    },
+    "URLs exatas excedentes": {
+      "antes": 425,
+      "depois": 0
+    },
+    "chaves normalizadas excedentes": {
+      "antes": 425,
+      "depois": 0
+    },
+    "chaves com rótulos conflitantes": {
+      "antes": 0,
+      "depois": 0
+    },
+    "rótulos inválidos": {
+      "antes": 0,
+      "depois": 0
+    },
+    "URLs que mudam na normalização": {
+      "antes": 0,
+      "depois": 0
+    },
+    "URLs fora da política sintática": {
+      "antes": 0,
+      "depois": 0
+    },
+    "URLLength divergente": {
+      "antes": 187151,
+      "depois": 0
+    },
+    "DomainLength divergente": {
+      "antes": 0,
+      "depois": 0
+    },
+    "IsHTTPS divergente": {
+      "antes": 493,
+      "depois": 0
+    },
+    "IsDomainIP divergente": {
+      "antes": 30,
+      "depois": 0
+    },
+    "URLs com caractere de substituição": {
+      "antes": 0,
+      "depois": 0
+    },
+    "URLs com escape percentual suspeito": {
+      "antes": 0,
+      "depois": 0
+    }
+  }
+}

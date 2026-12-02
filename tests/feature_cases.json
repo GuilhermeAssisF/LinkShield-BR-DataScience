@@ -1,0 +1,17 @@
+{
+  "valid": [
+    {"url":"https://example.test", "expected":{"URLLength":20,"DomainLength":12,"IsHTTPS":1,"IsDomainIP":0,"profundidade_caminho":0}},
+    {"url":"HTTP://USER:pass@A.Example.test:8080/a//b/?x=1&next=https%3A%2F%2Fexample.test#ok", "expected":{"IsHTTPS":0,"porta_incomum":1,"tem_userinfo":1,"qtd_parametros":2,"tem_url_em_query":1,"profundidade_caminho":3,"tem_fragmento":1}},
+    {"url":"https://192.0.2.1:443/", "expected":{"IsDomainIP":1,"porta_incomum":0,"qtd_rotulos_host":0}},
+    {"url":"http://[2001:db8::1]:00080/", "expected":{"IsDomainIP":1,"porta_incomum":0}},
+    {"url":"http://[::ffff:192.0.2.1]/", "expected":{"IsDomainIP":1}},
+    {"url":"https://xn--caf-dma.test/café/😀?x=１２#", "expected":{"tem_punycode":1,"tem_fragmento":1,"qtd_digitos_url":0}},
+    {"url":"https://café.test/ação/😀?x=１", "expected":{"DomainLength":9,"qtd_digitos_url":0,"tem_punycode":0}},
+    {"url":"https://example.test/?#", "expected":{"tem_query":0,"tem_fragmento":1}},
+    {"url":"https://example.test/%zz%20?x=1&&y=2", "expected":{"qtd_escapes_percentuais":1,"qtd_parametros":2}},
+    {"url":"https://a.b.example.com.br./login/confirmar", "expected":{"qtd_rotulos_host":5,"qtd_subdominios_aprox":3,"qtd_termos_sensiveis":3}},
+    {"url":"http://127.000.0.1/", "expected":{"IsDomainIP":0}},
+    {"url":"https://example.test:0/a", "expected":{"porta_incomum":1}}
+  ],
+  "invalid": ["", "ftp://example.test", "https://", "https://example.test:65536", "https://example.test:abc", "https://[::zz]/", "https://[fe80::1%25eth0]/", "https://example.test/a b", "https://example.test\\x", "https://exa%6dple.test", "https://example.test\n", "https://example.test/ "]
+}

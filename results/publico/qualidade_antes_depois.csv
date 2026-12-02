@@ -1,0 +1,17 @@
+,antes,depois,diferença
+registros,235795,235370,-425
+células nulas (recorte),0,0,0
+URLs ausentes/vazias,0,0,0
+linhas idênticas excedentes,0,0,0
+URLs exatas excedentes,425,0,-425
+chaves normalizadas excedentes,425,0,-425
+chaves com rótulos conflitantes,0,0,0
+rótulos inválidos,0,0,0
+URLs que mudam na normalização,0,0,0
+URLs fora da política sintática,0,0,0
+URLLength divergente,187151,0,-187151
+DomainLength divergente,0,0,0
+IsHTTPS divergente,493,0,-493
+IsDomainIP divergente,30,0,-30
+URLs com caractere de substituição,0,0,0
+URLs com escape percentual suspeito,0,0,0
